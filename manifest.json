@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Graffiti — Page Marker",
+  "version": "1.0.0",
+  "description": "Draw freehand or shapes (lines, arrows, rectangles, ellipses) on any web page.",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Draw on this page (Alt+Shift+G)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+G"
+      },
+      "description": "Toggle drawing mode on the current page"
+    }
+  }
+}
